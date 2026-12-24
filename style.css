@@ -1,0 +1,13 @@
+
+:root{--bg:#fbfaf7;--ink:#20282b;--soft:#5d686c;--line:#d9ddd9;--head:#1f4e5f;--tint:#e6eef0;--warn:#8c2f22}
+@media(prefers-color-scheme:dark){:root{--bg:#14191b;--ink:#e6e9e7;--soft:#a3adaf;--line:#333d40;--head:#8fc4d6;--tint:#1f2b2f;--warn:#eaa195}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.95 "Noto Naskh Arabic","Geeza Pro","Traditional Arabic",serif}
+main{max-width:860px;margin:auto;padding:28px 20px 70px}h1{font-size:1.65rem;line-height:1.6;color:var(--head);margin:.3em 0}
+h2{font-size:1.25rem;color:var(--head);margin:2em 0 .5em;border-bottom:1px solid var(--line);padding-bottom:.2em}h3{font-size:1.05rem;margin:1.4em 0 .4em}
+p{margin:.55em 0}a{color:var(--head)}.note{color:var(--warn);font-size:.92rem}.soft{color:var(--soft);font-size:.92rem}
+table{width:100%;border-collapse:collapse;margin:.8em 0;font-size:.95rem;line-height:1.75}th,td{border:1px solid var(--line);padding:8px 11px;text-align:right;vertical-align:top}th{background:var(--tint);color:var(--head)}
+ul.list{list-style:none;padding:0}ul.list li{border-bottom:1px solid var(--line);padding:14px 0}ul.list a{font-size:1.12rem;font-weight:700;text-decoration:none}ul.list a:hover{text-decoration:underline}
+label{display:flex;gap:10px;align-items:baseline;padding:5px 0;cursor:pointer}input{width:18px;height:18px;flex:none;accent-color:#1f4e5f}
+nav{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.95rem}
+@media(max-width:600px){body{font-size:18px}thead{display:none}table,tbody,tr,td{display:block;width:100%}tr{border:1px solid var(--line);margin-bottom:12px}td{border:0;border-bottom:1px solid var(--line)}td:last-child{border:0}td::before{content:attr(data-h);display:block;color:var(--head);font-weight:700;font-size:.85rem}}
+@media print{nav{display:none}}
